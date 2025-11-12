@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+
+# Mac
+.DS_Store
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# pytest
+.pytest_cache/
+
+# Environment variables
+.env
+
+# Node modules (in case)
+node_modules/
+
+# Ignore large image folders if you never want to push them (optional)
+# static/final_project/
+
